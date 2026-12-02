@@ -1,0 +1,6 @@
+:root{--c:#00695c;--a:#ff8f00}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,sans-serif;line-height:1.6}
+.hero{background:var(--c);color:#fff;padding:80px 0}.hero .btn{background:var(--a);border:0;color:#000}
+.card{transition:transform .3s}.card:hover{transform:translateY(-6px)}
+footer{background:#111;color:#ccc;padding:20px 0;margin-top:40px}
+:focus-visible{outline:3px solid var(--a)}
